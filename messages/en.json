@@ -51,7 +51,7 @@
       "acsUrl": "ACS URL (where SAML responses are posted)",
       "copied": "Copied",
       "copy": "Copy",
-      "description": "The Karasu Lab (Service Provider) values an identity provider administrator needs to configure a SAML 2.0 connection. Replace {providerId} in the URLs with the ID of the registered SSO provider.",
+      "description": "The Karasu Lab (Service Provider) values an identity provider administrator needs to configure a SAML 2.0 connection. Replace '{providerId}' in the URLs with the ID of the registered SSO provider.",
       "entityId": "SP Entity ID (Audience)",
       "metadataUrl": "SP metadata URL",
       "title": "SAML connection information"
