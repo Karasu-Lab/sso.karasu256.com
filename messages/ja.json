@@ -51,7 +51,7 @@
       "acsUrl": "ACS URL (SAML応答の送信先)",
       "copied": "コピーしました",
       "copy": "コピー",
-      "description": "IdP管理者が SAML 2.0 接続を設定するための、Karasu Lab (Service Provider) 側の情報です。URL中の {providerId} は、登録されたSSOプロバイダーのIDに置き換えてください。",
+      "description": "IdP管理者が SAML 2.0 接続を設定するための、Karasu Lab (Service Provider) 側の情報です。URL中の '{providerId}' は、登録されたSSOプロバイダーのIDに置き換えてください。",
       "entityId": "SP Entity ID (Audience)",
       "metadataUrl": "SPメタデータ URL",
       "title": "SAML接続情報"

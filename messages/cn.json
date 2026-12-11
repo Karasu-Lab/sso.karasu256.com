@@ -51,7 +51,7 @@
       "acsUrl": "ACS URL(SAML 响应的发送地址)",
       "copied": "已复制",
       "copy": "复制",
-      "description": "这是 IdP 管理员配置 SAML 2.0 连接时所需的 Karasu Lab(服务提供方)信息。请将 URL 中的 {providerId} 替换为已注册的 SSO 提供商 ID。",
+      "description": "这是 IdP 管理员配置 SAML 2.0 连接时所需的 Karasu Lab(服务提供方)信息。请将 URL 中的 '{providerId}' 替换为已注册的 SSO 提供商 ID。",
       "entityId": "SP Entity ID(Audience)",
       "metadataUrl": "SP 元数据 URL",
       "title": "SAML 连接信息"
